@@ -1,8 +1,8 @@
 {
  "name": "谜语小丑导入器",
  "icon": "icon.png",
- "version": "0.1.11",
- "versionCode": 12,
+ "version": "0.1.12",
+ "versionCode": 13,
  "description": "把谜语小丑的 CG 图片推送到手环基础版",
  "author": "等我刷个美咕噜",
  "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
