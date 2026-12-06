@@ -1,1 +1,404 @@
-{"packs": [{"id": "p1", "name": "CG包一", "files": [{"path": "ev101a.jpg", "bytes": 12623}, {"path": "ev101aba.jpg", "bytes": 12539}, {"path": "ev102a.jpg", "bytes": 11467}, {"path": "ev103a.jpg", "bytes": 11817}, {"path": "ev104a.jpg", "bytes": 10152}, {"path": "ev104abe.jpg", "bytes": 10164}, {"path": "ev105a.jpg", "bytes": 8610}, {"path": "ev105abb.jpg", "bytes": 9873}, {"path": "ev105adc.jpg", "bytes": 8444}, {"path": "ev106a.jpg", "bytes": 8752}, {"path": "ev106abd.jpg", "bytes": 8955}, {"path": "ev106acg.jpg", "bytes": 9068}, {"path": "ev106adh.jpg", "bytes": 9035}, {"path": "ev107a.jpg", "bytes": 13430}, {"path": "ev108a.jpg", "bytes": 9516}, {"path": "ev108aae.jpg", "bytes": 9618}, {"path": "ev108aaf.jpg", "bytes": 9810}, {"path": "ev109a.jpg", "bytes": 11293}, {"path": "ev110a.jpg", "bytes": 14640}, {"path": "ev111a.jpg", "bytes": 11475}, {"path": "ev111abd.jpg", "bytes": 11384}, {"path": "ev112a.jpg", "bytes": 12024}, {"path": "ev112aee.jpg", "bytes": 12626}, {"path": "ev112agf.jpg", "bytes": 12987}, {"path": "ev112aif.jpg", "bytes": 12131}, {"path": "ev112akj.jpg", "bytes": 12111}, {"path": "ev112anf.jpg", "bytes": 12003}, {"path": "ev113a.jpg", "bytes": 10403}, {"path": "ev114a.jpg", "bytes": 9310}, {"path": "ev115a.jpg", "bytes": 9301}, {"path": "ev115ajg.jpg", "bytes": 9376}, {"path": "ev116a.jpg", "bytes": 10376}, {"path": "ev116aff.jpg", "bytes": 10399}, {"path": "ev117a.jpg", "bytes": 9061}, {"path": "ev117aaa.jpg", "bytes": 9141}, {"path": "ev117aec.jpg", "bytes": 9069}, {"path": "ev118a.jpg", "bytes": 13034}, {"path": "ev119a.jpg", "bytes": 10626}, {"path": "ev119aba.jpg", "bytes": 11088}, {"path": "ev119abc.jpg", "bytes": 11104}, {"path": "ev119acb.jpg", "bytes": 10842}, {"path": "ev120a.jpg", "bytes": 10008}, {"path": "ev120aba.jpg", "bytes": 9837}, {"path": "ev120acb.jpg", "bytes": 9666}, {"path": "ev201a.jpg", "bytes": 10324}, {"path": "ev202a.jpg", "bytes": 12693}, {"path": "ev203a.jpg", "bytes": 11366}, {"path": "ev204a.jpg", "bytes": 8103}, {"path": "ev205a.jpg", "bytes": 11027}, {"path": "ev206a.jpg", "bytes": 6818}, {"path": "ev207a.jpg", "bytes": 9349}, {"path": "ev207aaa.jpg", "bytes": 9049}, {"path": "ev207aab.jpg", "bytes": 8684}, {"path": "ev207acb.jpg", "bytes": 10640}, {"path": "ev208a.jpg", "bytes": 11794}, {"path": "ev209a.jpg", "bytes": 8866}, {"path": "ev210a.jpg", "bytes": 9908}, {"path": "ev210abh.jpg", "bytes": 10026}, {"path": "ev211a.jpg", "bytes": 12265}, {"path": "ev211afa.jpg", "bytes": 12181}, {"path": "ev212a.jpg", "bytes": 10747}, {"path": "ev212abd.jpg", "bytes": 9884}, {"path": "ev212aca.jpg", "bytes": 11425}, {"path": "ev212ahj.jpg", "bytes": 11415}, {"path": "ev213a.jpg", "bytes": 13771}, {"path": "ev213aee.jpg", "bytes": 13654}, {"path": "ev213ahf.jpg", "bytes": 13690}, {"path": "ev214a.jpg", "bytes": 12055}, {"path": "ev214adh.jpg", "bytes": 12096}, {"path": "ev215a.jpg", "bytes": 11017}, {"path": "ev215alc.jpg", "bytes": 11007}, {"path": "ev216a.jpg", "bytes": 9038}, {"path": "ev216abd.jpg", "bytes": 8787}, {"path": "ev217a.jpg", "bytes": 10981}, {"path": "ev217aab.jpg", "bytes": 10662}, {"path": "ev217acg.jpg", "bytes": 10945}, {"path": "ev218a.jpg", "bytes": 11262}, {"path": "ev219a.jpg", "bytes": 12169}, {"path": "ev219acf.jpg", "bytes": 12145}, {"path": "ev219adg.jpg", "bytes": 12253}, {"path": "ev220a.jpg", "bytes": 13310}, {"path": "ev220abb.jpg", "bytes": 13075}], "totalBytes": 887669}, {"id": "p2", "name": "CG包二", "files": [{"path": "ev301a.jpg", "bytes": 14217}, {"path": "ev302a.jpg", "bytes": 12978}, {"path": "ev303a.jpg", "bytes": 12846}, {"path": "ev304a.jpg", "bytes": 8731}, {"path": "ev305a.jpg", "bytes": 12515}, {"path": "ev306a.jpg", "bytes": 10578}, {"path": "ev307a.jpg", "bytes": 12447}, {"path": "ev308a.jpg", "bytes": 13734}, {"path": "ev309a.jpg", "bytes": 11569}, {"path": "ev310a.jpg", "bytes": 12102}, {"path": "ev311a.jpg", "bytes": 11023}, {"path": "ev311aba.jpg", "bytes": 11201}, {"path": "ev311acd.jpg", "bytes": 10498}, {"path": "ev311adf.jpg", "bytes": 10395}, {"path": "ev311age.jpg", "bytes": 10874}, {"path": "ev312a.jpg", "bytes": 9422}, {"path": "ev312abd.jpg", "bytes": 9350}, {"path": "ev312ace.jpg", "bytes": 9648}, {"path": "ev312adf.jpg", "bytes": 9916}, {"path": "ev313mm.jpg", "bytes": 12466}, {"path": "ev313mmaa.jpg", "bytes": 12540}, {"path": "ev313mmca.jpg", "bytes": 12366}, {"path": "ev313mmdb.jpg", "bytes": 12348}, {"path": "ev313mmed.jpg", "bytes": 12262}, {"path": "ev313mmga.jpg", "bytes": 12362}, {"path": "ev313mmif.jpg", "bytes": 12652}, {"path": "ev314mm.jpg", "bytes": 11969}, {"path": "ev315a.jpg", "bytes": 11261}, {"path": "ev316a.jpg", "bytes": 9934}, {"path": "ev317a.jpg", "bytes": 9570}, {"path": "ev318a.jpg", "bytes": 10258}, {"path": "ev319a.jpg", "bytes": 10032}, {"path": "ev319abc.jpg", "bytes": 9891}, {"path": "ev319acf.jpg", "bytes": 10239}, {"path": "ev319adb.jpg", "bytes": 10328}, {"path": "ev319aef.jpg", "bytes": 9976}, {"path": "ev320a.jpg", "bytes": 10292}, {"path": "ev320abb.jpg", "bytes": 10114}, {"path": "ev401a.jpg", "bytes": 11776}, {"path": "ev402a.jpg", "bytes": 13409}, {"path": "ev402abh.jpg", "bytes": 13302}, {"path": "ev403a.jpg", "bytes": 10442}, {"path": "ev404a.jpg", "bytes": 14205}, {"path": "ev405a.jpg", "bytes": 15982}, {"path": "ev406a.jpg", "bytes": 10624}, {"path": "ev407a.jpg", "bytes": 12261}, {"path": "ev408a.jpg", "bytes": 12926}, {"path": "ev409a.jpg", "bytes": 14858}, {"path": "ev410a.jpg", "bytes": 12911}, {"path": "ev411a.jpg", "bytes": 11724}, {"path": "ev412a.jpg", "bytes": 12047}, {"path": "ev413a.jpg", "bytes": 14386}, {"path": "ev414a.jpg", "bytes": 13298}, {"path": "ev415a.jpg", "bytes": 12185}, {"path": "ev416a.jpg", "bytes": 12055}, {"path": "ev417a.jpg", "bytes": 11577}, {"path": "ev417abc.jpg", "bytes": 11672}, {"path": "ev417acc.jpg", "bytes": 10913}, {"path": "ev417add.jpg", "bytes": 10873}, {"path": "ev417aed.jpg", "bytes": 10887}, {"path": "ev417afd.jpg", "bytes": 10752}, {"path": "ev417age.jpg", "bytes": 10885}, {"path": "ev417ahd.jpg", "bytes": 10915}, {"path": "ev418a.jpg", "bytes": 10448}, {"path": "ev419a.jpg", "bytes": 11576}, {"path": "ev419ace.jpg", "bytes": 12222}, {"path": "ev419aec.jpg", "bytes": 11233}, {"path": "ev419ahd.jpg", "bytes": 11630}, {"path": "ev420a.jpg", "bytes": 12978}, {"path": "ev420acc.jpg", "bytes": 12972}], "totalBytes": 814828}, {"id": "p3", "name": "CG包三", "files": [{"path": "ev501a.jpg", "bytes": 12652}, {"path": "ev502a.jpg", "bytes": 12321}, {"path": "ev502aah.jpg", "bytes": 12142}, {"path": "ev502ace.jpg", "bytes": 12413}, {"path": "ev502add.jpg", "bytes": 12348}, {"path": "ev502adh.jpg", "bytes": 12209}, {"path": "ev502aei.jpg", "bytes": 12378}, {"path": "ev502afb.jpg", "bytes": 12446}, {"path": "ev502afh.jpg", "bytes": 12252}, {"path": "ev502aji.jpg", "bytes": 12409}, {"path": "ev503a.jpg", "bytes": 13078}, {"path": "ev503ace.jpg", "bytes": 12956}, {"path": "ev503ada.jpg", "bytes": 12948}, {"path": "ev503agj.jpg", "bytes": 13193}, {"path": "ev504a.jpg", "bytes": 12154}, {"path": "ev504afb.jpg", "bytes": 12035}, {"path": "ev505a.jpg", "bytes": 12554}, {"path": "ev505abd.jpg", "bytes": 12464}, {"path": "ev505aei.jpg", "bytes": 12683}, {"path": "ev506a.jpg", "bytes": 11960}, {"path": "ev507a.jpg", "bytes": 9482}, {"path": "ev507aba.jpg", "bytes": 9478}, {"path": "ev507aca.jpg", "bytes": 9539}, {"path": "ev508a.jpg", "bytes": 11309}, {"path": "ev601a.jpg", "bytes": 9803}, {"path": "ev602a.jpg", "bytes": 8442}, {"path": "ev603a.jpg", "bytes": 12219}, {"path": "ev603aca.jpg", "bytes": 12438}, {"path": "ev604a.jpg", "bytes": 10901}, {"path": "ev604aab.jpg", "bytes": 10920}, {"path": "sd001.jpg", "bytes": 17111}, {"path": "sd002.jpg", "bytes": 14279}, {"path": "sd003.jpg", "bytes": 13801}, {"path": "sd004.jpg", "bytes": 17363}, {"path": "sd005.jpg", "bytes": 19924}, {"path": "sd006.jpg", "bytes": 17677}, {"path": "sd007.jpg", "bytes": 19837}, {"path": "sd008.jpg", "bytes": 13940}, {"path": "sd009.jpg", "bytes": 16133}, {"path": "sd010.jpg", "bytes": 16933}, {"path": "sd011.jpg", "bytes": 18795}, {"path": "sd012.jpg", "bytes": 15548}, {"path": "sd013.jpg", "bytes": 13332}, {"path": "sd014.jpg", "bytes": 16337}, {"path": "sd101.jpg", "bytes": 17074}, {"path": "sd102.jpg", "bytes": 14426}, {"path": "sd103.jpg", "bytes": 17179}, {"path": "sd104.jpg", "bytes": 12966}, {"path": "sd105.jpg", "bytes": 17834}, {"path": "sd201.jpg", "bytes": 13048}, {"path": "sd202.jpg", "bytes": 19897}, {"path": "sd203.jpg", "bytes": 16492}, {"path": "sd204.jpg", "bytes": 17528}, {"path": "sd301.jpg", "bytes": 13247}, {"path": "sd302.jpg", "bytes": 18402}, {"path": "sd401.jpg", "bytes": 19016}, {"path": "sd402.jpg", "bytes": 14537}, {"path": "sd501.jpg", "bytes": 14421}, {"path": "sd502.jpg", "bytes": 16672}], "totalBytes": 827875}, {"id": "p4", "name": "CG包四", "files": [{"path": "sp_カードキー.jpg", "bytes": 5157}, {"path": "sp_サプリケース_序盤.jpg", "bytes": 7282}, {"path": "sp_サプリケース_終盤.jpg", "bytes": 5952}, {"path": "sp_モブ男女ａ.jpg", "bytes": 7233}, {"path": "sp_モブ男女ｂ.jpg", "bytes": 6802}, {"path": "sp_モブ男女ｃ.jpg", "bytes": 7409}, {"path": "sp_ラーメン.jpg", "bytes": 15613}, {"path": "sp_斬撃b.jpg", "bytes": 4870}, {"path": "sp_札束.jpg", "bytes": 10785}, {"path": "sp_羽月のラブレター.jpg", "bytes": 6809}, {"path": "sp_薬物.jpg", "bytes": 4682}, {"path": "sp_見取り図.jpg", "bytes": 14316}, {"path": "sp_銃_恭平.jpg", "bytes": 7675}, {"path": "sp_銃_恭平後.jpg", "bytes": 7956}, {"path": "sp_銃ａ.jpg", "bytes": 4559}, {"path": "sp_銃ｂ.jpg", "bytes": 4569}, {"path": "sp_銃ｃ.jpg", "bytes": 3919}, {"path": "sp_銃ｃ_後.jpg", "bytes": 3990}], "totalBytes": 129578}]}
+{
+ "packs": [
+  {
+   "id": "p1",
+   "name": "CG包一",
+   "files": [
+    {
+     "path": "ev101a.jpg",
+     "bytes": 12623
+    },
+    {
+     "path": "ev101aba.jpg",
+     "bytes": 12539
+    },
+    {
+     "path": "ev102a.jpg",
+     "bytes": 11467
+    },
+    {
+     "path": "ev103a.jpg",
+     "bytes": 11817
+    },
+    {
+     "path": "ev104a.jpg",
+     "bytes": 10152
+    },
+    {
+     "path": "ev104abe.jpg",
+     "bytes": 10164
+    },
+    {
+     "path": "ev105a.jpg",
+     "bytes": 8610
+    },
+    {
+     "path": "ev105abb.jpg",
+     "bytes": 9873
+    },
+    {
+     "path": "ev105adc.jpg",
+     "bytes": 8444
+    },
+    {
+     "path": "ev107a.jpg",
+     "bytes": 13430
+    },
+    {
+     "path": "ev108aae.jpg",
+     "bytes": 9618
+    },
+    {
+     "path": "ev108aaf.jpg",
+     "bytes": 9810
+    },
+    {
+     "path": "ev109a.jpg",
+     "bytes": 11293
+    },
+    {
+     "path": "ev110a.jpg",
+     "bytes": 14640
+    },
+    {
+     "path": "ev202a.jpg",
+     "bytes": 12693
+    },
+    {
+     "path": "ev203a.jpg",
+     "bytes": 11366
+    },
+    {
+     "path": "ev204a.jpg",
+     "bytes": 8103
+    },
+    {
+     "path": "ev206a.jpg",
+     "bytes": 6818
+    },
+    {
+     "path": "ev207a.jpg",
+     "bytes": 9349
+    },
+    {
+     "path": "ev207aaa.jpg",
+     "bytes": 9049
+    },
+    {
+     "path": "ev207aab.jpg",
+     "bytes": 8684
+    },
+    {
+     "path": "ev207acb.jpg",
+     "bytes": 10640
+    },
+    {
+     "path": "ev208a.jpg",
+     "bytes": 11794
+    },
+    {
+     "path": "ev209a.jpg",
+     "bytes": 8866
+    }
+   ],
+   "totalBytes": 887669
+  },
+  {
+   "id": "p2",
+   "name": "CG包二",
+   "files": [
+    {
+     "path": "ev302a.jpg",
+     "bytes": 12978
+    },
+    {
+     "path": "ev303a.jpg",
+     "bytes": 12846
+    },
+    {
+     "path": "ev304a.jpg",
+     "bytes": 8731
+    },
+    {
+     "path": "ev307a.jpg",
+     "bytes": 12447
+    },
+    {
+     "path": "ev308a.jpg",
+     "bytes": 13734
+    },
+    {
+     "path": "ev310a.jpg",
+     "bytes": 12102
+    },
+    {
+     "path": "ev401a.jpg",
+     "bytes": 11776
+    },
+    {
+     "path": "ev402a.jpg",
+     "bytes": 13409
+    },
+    {
+     "path": "ev402abh.jpg",
+     "bytes": 13302
+    },
+    {
+     "path": "ev403a.jpg",
+     "bytes": 10442
+    },
+    {
+     "path": "ev404a.jpg",
+     "bytes": 14205
+    },
+    {
+     "path": "ev405a.jpg",
+     "bytes": 15982
+    },
+    {
+     "path": "ev406a.jpg",
+     "bytes": 10624
+    },
+    {
+     "path": "ev407a.jpg",
+     "bytes": 12261
+    },
+    {
+     "path": "ev408a.jpg",
+     "bytes": 12926
+    },
+    {
+     "path": "ev409a.jpg",
+     "bytes": 14858
+    },
+    {
+     "path": "ev410a.jpg",
+     "bytes": 12911
+    }
+   ],
+   "totalBytes": 814828
+  },
+  {
+   "id": "p3",
+   "name": "CG包三",
+   "files": [
+    {
+     "path": "ev501a.jpg",
+     "bytes": 12652
+    },
+    {
+     "path": "ev506a.jpg",
+     "bytes": 11960
+    },
+    {
+     "path": "ev601a.jpg",
+     "bytes": 9803
+    },
+    {
+     "path": "ev603a.jpg",
+     "bytes": 12219
+    },
+    {
+     "path": "ev603aca.jpg",
+     "bytes": 12438
+    },
+    {
+     "path": "sd001.jpg",
+     "bytes": 17111
+    },
+    {
+     "path": "sd002.jpg",
+     "bytes": 14279
+    },
+    {
+     "path": "sd003.jpg",
+     "bytes": 13801
+    },
+    {
+     "path": "sd004.jpg",
+     "bytes": 17363
+    },
+    {
+     "path": "sd005.jpg",
+     "bytes": 19924
+    },
+    {
+     "path": "sd006.jpg",
+     "bytes": 17677
+    },
+    {
+     "path": "sd007.jpg",
+     "bytes": 19837
+    },
+    {
+     "path": "sd008.jpg",
+     "bytes": 13940
+    },
+    {
+     "path": "sd009.jpg",
+     "bytes": 16133
+    },
+    {
+     "path": "sd010.jpg",
+     "bytes": 16933
+    },
+    {
+     "path": "sd011.jpg",
+     "bytes": 18795
+    },
+    {
+     "path": "sd012.jpg",
+     "bytes": 15548
+    },
+    {
+     "path": "sd013.jpg",
+     "bytes": 13332
+    },
+    {
+     "path": "sd014.jpg",
+     "bytes": 16337
+    },
+    {
+     "path": "sd101.jpg",
+     "bytes": 17074
+    },
+    {
+     "path": "sd102.jpg",
+     "bytes": 14426
+    },
+    {
+     "path": "sd103.jpg",
+     "bytes": 17179
+    },
+    {
+     "path": "sd104.jpg",
+     "bytes": 12966
+    },
+    {
+     "path": "sd105.jpg",
+     "bytes": 17834
+    },
+    {
+     "path": "sd201.jpg",
+     "bytes": 13048
+    },
+    {
+     "path": "sd202.jpg",
+     "bytes": 19897
+    },
+    {
+     "path": "sd203.jpg",
+     "bytes": 16492
+    },
+    {
+     "path": "sd204.jpg",
+     "bytes": 17528
+    },
+    {
+     "path": "sd301.jpg",
+     "bytes": 13247
+    },
+    {
+     "path": "sd302.jpg",
+     "bytes": 18402
+    },
+    {
+     "path": "sd401.jpg",
+     "bytes": 19016
+    },
+    {
+     "path": "sd402.jpg",
+     "bytes": 14537
+    },
+    {
+     "path": "sd501.jpg",
+     "bytes": 14421
+    },
+    {
+     "path": "sd502.jpg",
+     "bytes": 16672
+    }
+   ],
+   "totalBytes": 827875
+  },
+  {
+   "id": "p4",
+   "name": "CG包四",
+   "files": [
+    {
+     "path": "sp_カードキー.jpg",
+     "bytes": 5157
+    },
+    {
+     "path": "sp_サプリケース_序盤.jpg",
+     "bytes": 7282
+    },
+    {
+     "path": "sp_サプリケース_終盤.jpg",
+     "bytes": 5952
+    },
+    {
+     "path": "sp_モブ男女ａ.jpg",
+     "bytes": 7233
+    },
+    {
+     "path": "sp_モブ男女ｂ.jpg",
+     "bytes": 6802
+    },
+    {
+     "path": "sp_モブ男女ｃ.jpg",
+     "bytes": 7409
+    },
+    {
+     "path": "sp_ラーメン.jpg",
+     "bytes": 15613
+    },
+    {
+     "path": "sp_斬撃b.jpg",
+     "bytes": 4870
+    },
+    {
+     "path": "sp_札束.jpg",
+     "bytes": 10785
+    },
+    {
+     "path": "sp_羽月のラブレター.jpg",
+     "bytes": 6809
+    },
+    {
+     "path": "sp_薬物.jpg",
+     "bytes": 4682
+    },
+    {
+     "path": "sp_見取り図.jpg",
+     "bytes": 14316
+    },
+    {
+     "path": "sp_銃_恭平.jpg",
+     "bytes": 7675
+    },
+    {
+     "path": "sp_銃_恭平後.jpg",
+     "bytes": 7956
+    },
+    {
+     "path": "sp_銃ａ.jpg",
+     "bytes": 4559
+    },
+    {
+     "path": "sp_銃ｂ.jpg",
+     "bytes": 4569
+    },
+    {
+     "path": "sp_銃ｃ.jpg",
+     "bytes": 3919
+    },
+    {
+     "path": "sp_銃ｃ_後.jpg",
+     "bytes": 3990
+    }
+   ],
+   "totalBytes": 129578
+  }
+ ]
+}
